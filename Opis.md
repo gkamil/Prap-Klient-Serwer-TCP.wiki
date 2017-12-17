@@ -1,0 +1,1 @@
+Projekt zaliczeniowy z przedmiotu Projektowane aplikacji sieciowych.
